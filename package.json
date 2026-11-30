@@ -28,7 +28,7 @@
     "@iobroker/adapter-core": "^3.4.3",
     "@iobroker/dm-utils": "^3.2.1",
     "@network-utils/arp-lookup": "^2.1.0",
-    "cron": "^4.4.0",
+    "cron": "^4.4.2",
     "evilscan": "1.9.1",
     "oui-data": "^1.1.562",
     "wol": "1.0.7"
