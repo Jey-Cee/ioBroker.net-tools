@@ -180,7 +180,7 @@ The adapter provides Blockly blocks in the "SendTo" category of the JavaScript a
 ## License
 Attribution-NonCommercial 4.0 (CC BY-NC 4.0)
 
-Copyright (c) 2025-2026 Jey Cee <iobroker@all-smart.net>
+Copyright (c) 2025-2027 Jey Cee <iobroker@all-smart.net>
 
 http://creativecommons.org/licenses/by-nc/4.0/
 
