@@ -1,17 +1,17 @@
 {
-    "Ping Interval": "Intervalo de ping",
-    "Port Scan": "Ejecute el escaneo de puertos para localhost al inicio",
-    "Port List": "Lista de puertos a escanear",
-    "Settings": "Ajustes",
+    "Ping Interval": "Intervalo de ping en segundos (mínimo 5)",
+    "Port Scan": "Escanear los puertos de localhost al iniciar",
+    "Port List": "Puertos a escanear, separados por comas (se admiten rangos como 20-30)",
+    "Settings": "Configuración",
     "Devices": "Dispositivos",
     "License Key": "Clave de licencia",
-    "License Key Help": "Introduzca aquí su clave de licencia. Puede comprar una en la tienda ALL SMART.",
-    "interfaceSelectInfo": "Seleccione la interfaz que se utilizará para buscar dispositivos.",
+    "License Key Help": "Introducir aquí la clave de licencia. Se puede comprar una en la tienda ALL SMART.",
+    "interfaceSelectInfo": "Seleccionar la interfaz que se usa para buscar dispositivos.",
     "startIp": "Dirección IP inicial",
     "endIp": "Dirección IP final",
-    "descriptionIpRange": "Si no introduce un rango de IP personalizado, Net Tools lo determinará a partir de la configuración de la interfaz.<br>Si el rango de IP se toma de la configuración de la interfaz, el escaneo puede tardar mucho tiempo.",
-    "autoSearch": "Detectar dispositivos automáticamente",
-    "searchSchedule": "Horario de la búsqueda",
-    "ignore list text": "Nota: Todas las direcciones MAC de esta lista se ignorarán en la detección automática.",
-    "Ignore List": "Lista de ignorados"
+    "descriptionIpRange": "Si no se introduce un rango de IP, Net Tools lo toma de la configuración de la interfaz seleccionada.<br>En ese caso, la búsqueda puede tardar mucho.",
+    "autoSearch": "Buscar dispositivos automáticamente",
+    "searchSchedule": "Programación de la búsqueda",
+    "ignore list text": "Nota: los dispositivos con una dirección MAC de esta lista se ignoran en la búsqueda de dispositivos.",
+    "Ignore List": "Lista de exclusión"
 }
