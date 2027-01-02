@@ -1,5 +1,4 @@
 {
-    "net-tools adapter settings": "Ajustes del adaptador para net-tools",
     "Ping Interval": "Intervalo de ping",
     "Port Scan": "Ejecute el escaneo de puertos para localhost al inicio",
     "Port List": "Lista de puertos a escanear",
@@ -14,6 +13,5 @@
     "autoSearch": "Detectar dispositivos automáticamente",
     "searchSchedule": "Horario de la búsqueda",
     "ignore list text": "Nota: Todas las direcciones MAC de esta lista se ignorarán en la detección automática.",
-    "justNotify": "Mostrar solo una notificación en el admin para los dispositivos encontrados.",
     "Ignore List": "Lista de ignorados"
 }

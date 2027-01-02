@@ -1,5 +1,4 @@
 {
-    "net-tools adapter settings": "Adapterinstellingen voor net-tools",
     "Ping Interval": "Ping-interval",
     "Port Scan": "Voer bij het starten een poortscan uit voor localhost",
     "Port List": "Lijst met te scannen poorten",
@@ -14,6 +13,5 @@
     "autoSearch": "Apparaten automatisch detecteren",
     "searchSchedule": "Tijdschema voor het zoeken",
     "ignore list text": "Let op: elk MAC-adres in deze lijst wordt bij automatische detectie genegeerd.",
-    "justNotify": "Alleen een melding in de admin tonen voor gevonden apparaten.",
     "Ignore List": "Negeerlijst"
 }
