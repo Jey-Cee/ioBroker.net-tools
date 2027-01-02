@@ -1,8 +1,7 @@
 {
-	"net-tools adapter settings": "Adapter settings for net-tools",
-	"Ping Interval": "Ping Interval in seconds",
+	"Ping Interval": "Ping interval in seconds (minimum 5)",
 	"Port Scan": "Run port scan for localhost on start",
-	"Port List": "List of ports to scan",
+	"Port List": "Ports to scan, separated by commas (ranges like 20-30 are allowed)",
 	"Settings": "Settings",
 	"Devices": "Devices",
 	"License Key": "License Key",
@@ -10,10 +9,9 @@
 	"interfaceSelectInfo": "Select the interface which will be used to scan for devices.",
 	"startIp": "Start IP address",
 	"endIp": "End IP address",
-	"descriptionIpRange": "If you do not enter a custom IP range Net Tools will determine it by interface configuration.<br>If the IP range is taken from interface configuration the scan process can take a long time to finish.",
+	"descriptionIpRange": "If no IP range is entered, Net Tools takes it from the configuration of the selected interface.<br>In that case the search can take a long time.",
 	"autoSearch": "Auto discover devices",
 	"searchSchedule": "Time schedule for the search",
-	"ignore list text": "Note: Every MAC address on this list will be ignored on autodiscovery.",
-	"justNotify": "Show only notification for found devices in admin.",
+	"ignore list text": "Note: Devices with a MAC address on this list are ignored by the device search.",
 	"Ignore List": "Ignore list"
 }

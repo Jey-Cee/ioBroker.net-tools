@@ -12,7 +12,7 @@
 
 ## net-tools adapter for ioBroker
 
-This adapter cyclic polls configured IPs, can send wake-on-lan packages and scan for open ports.
+This adapter cyclically pings configured IP addresses, can send Wake-on-LAN packets and scan for open ports.
 
 This discovery feature is provided by discovery adapter, which means discovery will be installed if is not and it has to run.
 Remark: This feature is limited to the subnet of the ioBroker host.
@@ -73,11 +73,11 @@ Set the wol object to true and 3 WOL packages are sent, with a pause of 750ms, t
 
 ### Port scan
 
-You can enter a list of ports or an range in config that should be scanned by default. If this field is empty the range 0-65535 will be taken as default.
+You can enter a comma-separated list of ports or ranges (e.g. `22,80,443` or `20-30`) in the adapter settings that is scanned by default. If this field is empty, a default list of common ports is used.
 It is also possible to specify a list or range for every device which will be used for a single scan.
 
 Enter a list or range of ports in object portList, if you want. This overwrites the setting in config.
-Set scan to true, this will scan for all open ports in the range of 0-65535 or what is defined in portList. This process takes a while.
+Set scan to true to scan the ports defined in portList, or the ports from the adapter settings if portList is empty. This process takes a while.
 The result will be written to object ports.
 
 ---
@@ -134,6 +134,7 @@ The adapter provides Blockly blocks in the "SendTo" category of the JavaScript a
 ## Changelog
 ### **WORK IN PROGRESS**
 - (@GermanBluefox) Added the message "help": a description of all messages for AI agents (e.g. pi-agent), and common.supportedMessages.help
+- (@Apollon77) Revised all texts and the translations
 
 ### 1.3.0 (2026-10-11)
 - (ioBroker-Bot) Adapter requires js-controller >= 6.0.11 now.
